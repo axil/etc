@@ -10,7 +10,19 @@ HISTSIZE=1000
 SAVEHIST=1000
 TERM=xterm
 #export PIP_USER=1
-export LC_ALL=en_GB.utf8
+#export LC_ALL=en_GB.utf8
+export LANGUAGE=UTF-8
+export LC_ALL=en_US.UTF-8
+export LANG=UTF-8
+export LC_CTYPE=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LC_COLLATE=$LANG
+export LC_CTYPE=$LANG
+export LC_MESSAGES=$LANG
+export LC_MONETARY=$LANG
+export LC_NUMERIC=$LANG
+export LC_TIME=$LANG
+export LC_ALL=$LANG
  
 setopt interactivecomments
 setopt globdots
@@ -54,7 +66,7 @@ alias ack='ack --pager="less -r"'
 alias ll='ls -l'
 alias se='sudoedit'
 alias msq='./manage.py sqlevolve catalogue |grep ADD |grep -v _tmp'
-alias a='source env/bin/activate'
+alias a='source venv/bin/activate'
 alias d='deactivate'
 alias pack='ack --type="python"'
 
@@ -87,3 +99,20 @@ cdp () {
     print _.dirname(_.realpath(${1}.__file__[:-1]))"
   )"
 }
+
+
+## >>> conda initialize >>>
+## !! Contents within this block are managed by 'conda init' !!
+#__conda_setup="$('/opt/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
+#if [ $? -eq 0 ]; then
+#    eval "$__conda_setup"
+#else
+#    if [ -f "/opt/miniconda3/etc/profile.d/conda.sh" ]; then
+#        . "/opt/miniconda3/etc/profile.d/conda.sh"
+#    else
+#        export PATH="/opt/miniconda3/bin:$PATH"
+#    fi
+#fi
+#unset __conda_setup
+## <<< conda initialize <<<
+

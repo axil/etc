@@ -527,6 +527,7 @@ autocmd BufReadPost *
 "au BufEnter {*.c,*.cpp,*.m,*.html,*.htm,*.css,*.js} set shiftwidth=4 tabstop=8 smarttab expandtab
 "au BufEnter *.css set shiftwidth=8 tabstop=8 nosmarttab noexpandtab
 au BufEnter {*.py,*.go,*.hs} set shiftwidth=4 tabstop=8 smarttab expandtab
+au BufEnter {*.vim} set shiftwidth=4 tabstop=8 smarttab expandtab
 au BufEnter {*.c,*.cpp,*.h,*.hpp,*.m,*.css,*py,*.sql,*.jl} set expandtab smarttab shiftwidth=4 tabstop=4
 au BufEnter {*.htm,*.html,*.jinja,*.svelte,*.js} set expandtab nosmarttab ts=2 sw=2 indentexpr= 
 au BufEnter *.jinja set syntax=htmldjango
