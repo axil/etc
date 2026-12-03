@@ -1,0 +1,2 @@
+﻿C:\Users\Lev\AppData\Roaming\Far Manager\Profile\Macros\scripts\FilterHistory.lua
+macro:load

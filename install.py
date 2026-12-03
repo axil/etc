@@ -101,6 +101,9 @@ def install_dotfiles():
 def install_log_vim_syntax():
     install('log.vim', '~/.vim/syntax/')
 
+def install_filter_history():
+    install('far/FilterHistory.lua', Path(os.environ['FARPROFILE']) / r"Macros\scripts")
+
 
 if __name__ == '__main__':
     python_vim()
@@ -115,3 +118,4 @@ if __name__ == '__main__':
     get_pyflakes()
     install_log_vim_syntax()
     install('patch_activate.sh', Path.home() / 'bin', True)
+    install_filter_history()
